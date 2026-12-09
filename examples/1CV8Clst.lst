@@ -1,0 +1,31 @@
+{0,
+{dc305485-7f35-48f8-af8b-38fea06b54e0,"Local cluster",1541,"DEMO-1C",0,0,34000,10,0,0,0,
+{1,
+{"DEMO-1C",1541}
+},1,0,1,0},
+{3,
+{11111111-1111-4111-8111-111111111111,"Demo_Accounting","demo accounting","MSSQLServer","localhost","Demo_Accounting","sa","FpLGfohxF3izj/hHGO8vph+fBe/sHBcND8XXArP1Fow=","DB=Demo_Accounting;DBMS=MSSQLServer;DBSrvr=localhost;DBUID=sa;Locale=en_US;Ref=Demo_Accounting;Srvr=DEMO-1C",0,
+{0,00010101000000,00010101000000,"","","",0},1,1,"",0,"","",1000,0,0,0,0,0,0,0,0}
+{22222222-2222-4222-8222-222222222222,"Demo_HR","demo hr","MSSQLServer","localhost","Demo_HR","","","DB=Demo_HR;DBMS=MSSQLServer;DBSrvr=localhost;DBUID=;Locale=en_US;Ref=Demo_HR;Srvr=DEMO-1C",0,
+{0,00010101000000,00010101000000,"","","",0},1,1,"",0,"","",1000,0,0,0,0,0,0,0,0}
+{33333333-3333-4333-8333-333333333333,"Demo_Trade","demo trade","MSSQLServer","localhost","Demo_Trade","sa","mBNo8Rh5cEJoFpYlbTYbfiPLO0xAttIrSmjdG2Q8ABQ=","DB=Demo_Trade;DBMS=MSSQLServer;DBSrvr=localhost;DBUID=sa;Locale=en_US;Ref=Demo_Trade;Srvr=DEMO-1C",0,
+{0,00010101000000,00010101000000,"","","",0},1,1,"",0,"","",1000,0,0,0,0,0,0,0,0}},
+{1,
+{7930a654-9c20-4bf0-9c3d-0e07d8d5491a,"DEMO-1C",1,0,1000,0058ddf0-eef7-43a2-8b95-3fcd5361a6eb,0}
+},
+{0},
+{1,
+{0058ddf0-eef7-43a2-8b95-3fcd5361a6eb,"Central server",1540,"DEMO-1C",1,
+{1,
+{1560,1591}
+},"","",0,0,8,256,1000,1,0,1,0,1,1541,0,0,300,"",""}
+},
+{1,
+{f0b4efb5-4ff3-4161-b94e-77bfa4aaf4b8,"Cluster manager","DEMO-1C",1,1,0058ddf0-eef7-43a2-8b95-3fcd5361a6eb,""}
+},
+{0},
+{0},
+{0},
+{0},
+{0}
+}
